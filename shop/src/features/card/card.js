@@ -8,9 +8,8 @@ const cardSlice = createSlice({
     },
      reducers:{
         setCardData: (state, action) =>{
-            console.log('привет')
             state.value = action.payload
-            console.log(state.value)
+            console.log(state.value,"хранилище")
         }
     }
 });

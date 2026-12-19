@@ -1,14 +1,320 @@
  .card-page{
-    background-color: #FFF;
+    background-color: #e8e8e8;
     width: 100%;
-    height: 100%;
+    height: 100vh;
+    /* display: flex; */
+    margin-bottom: 150px;
+    padding-top: 250px; padding-left: 20px;
     display: flex;
-    
+    flex-direction: row;
+    gap: 30px;
  }
- .Home{
-    /* background-color: #f4f4f4; */
-    background-color: #FFF;
-}
+
 .btn-category:first-child{
 margin-left: 2.5%;
 }
+.card-image{
+   width: 90px;
+   height: 115px;
+border-radius: 16px;
+}
+.storeCard{ 
+  padding: 20px;
+    background-color: white ;
+   display: flex;
+   width: 70%;
+  justify-content: space-between;
+ 
+  
+}
+.card-page-left{
+width: 60%;
+}
+
+.card-container{
+   width: 100%;
+  background-color: white;
+  border-radius: 16px;
+ 
+  
+  padding-left: 30px;
+   border-radius: 16px;
+}
+.card-order{
+ width: 85%;
+ background-color: white;
+ margin-left: 50px;
+ margin-right: 30px;
+ border-radius: 16px;
+ display: flex;
+  /* justify-content: center; */
+   /* align-items: center; */
+flex-direction: column;
+ gap: 50px;
+ padding: 25px;
+}
+.card-order-btn{
+   display: flex;
+    justify-content: center;
+   align-items: center;
+   width: 100%;
+   border-radius: 18px;
+   width: 400px;
+   height: 57px ;
+   background-color: #005bff;
+   color: white;
+   font-weight: 400;
+   font-size: 15px;
+   font-family: "Onest";
+   border: 0;
+   
+  
+
+}
+.card-order-top{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   width: 100%;
+   flex-direction: column;
+   gap: 12px;
+   border-bottom: 0.2px solid #001a3399;
+   padding-bottom: 30px;
+}
+.card-order-card{
+   font-size: 14px;
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+   font-family: "Onest";
+      border-bottom: 0.2px solid #001a3399;
+         padding-bottom: 30px;
+
+
+}
+.card-order-result{
+   font-size: 14px;
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+   font-family: "Onest";
+}
+.card-order-top p {
+color:#001a3399;
+font-family: "Onest";
+font-size: 14px;
+margin-left: 20px;
+
+}
+.card-order-card-link{
+   color: #005bff;
+
+}
+.card-order-card-subpart{
+   display: flex;
+   justify-content: space-between;
+   width: 100%;
+
+}
+.card-page-right{
+   display: flex;
+   flex-direction: column;
+   width: 30%;
+}
+.legal-entity{
+   display: flex;
+   flex-direction: row;
+   background-color: white;
+ margin-top: 13px;
+ border-radius: 18px;
+ padding: 15px;
+ margin-left: 50px;
+ gap: 10px;
+ width: 90%;
+ font-family: "Onest";
+
+}
+.legal-entity-icons{
+   color: #003078;
+   background-color:#37AFFF1A ;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   height: 45px;
+   width: 45px;
+   border-radius: 11px;
+
+}
+.legal-entity-text{
+   display: flex;
+   flex-direction: column;
+}
+.card-left-top{
+   background-color: white;
+   padding: 15px;
+   border-radius: 16px;
+   margin-bottom: 15px;
+   width: 100%;
+   display: flex;
+   flex-direction: row;
+   gap: 15px;
+   font-family: "Onest";
+   justify-content: space-between;
+   align-items: center;
+ 
+
+}
+.card-left-top-fafire{
+   justify-content: center;
+   align-items: center;
+   display: flex;
+   background-color: #f5f7fa;
+   border-radius: 12px;
+   width:50px ;
+   height: 50px;
+}
+.card-left-top-text{
+   display: flex;
+   flex-direction: column;
+   gap: 5px;
+}
+.card-left-left{
+   display: flex;
+   flex-direction: row;
+}
+.card-left-right{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   color: rgb(255, 40, 137);
+   font-weight: 600;
+   font-size: 14px;
+   background-color: rgba(255, 145, 175, 0.1);
+   border-radius: 10px;
+   padding: 0;
+   height: 25px;
+   width: 130px;
+   margin-right: 10px;
+  
+
+   
+}
+.storeCard-left{
+   display: flex;
+   flex-direction: row;
+}
+.block-info{
+
+}
+.card-name{
+
+}
+.sale-payment{
+display: flex;
+flex-direction: column;
+  font-family: "Onest";
+  gap: 5px;
+
+}
+.btn-info{
+
+}
+.buy{
+
+}
+.payment{
+background-color: rgb(54 173 251 / 10%);
+color: #005bff;
+border-radius: 8px;
+display: flex;
+justify-content: center;
+align-items: center;
+padding-left: ;
+}
+.sale{
+background-color:#ff79ab14 ;
+color:#f1117e ;
+border-radius: 8px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.buy-btn{
+   border: transparent;
+   border-radius: 11px;
+   padding: 8px;
+   font-family: "Onest";
+   width: 73px;
+   font-weight: 500;
+}
+.storeCard-right{
+   background-color: #edf2f5  ;
+   height: 32px;
+   width: 131px;
+   border-radius: 10px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   font-family: 'Onest';
+   border: none;
+}
+.btn-math{
+   border: transparent;
+  background-color: #edf2f5;
+  border-radius: 12px;
+}
+.block-info{
+   display: flex ;
+   flex-direction: column;
+   gap: 8px;
+   margin-right: 250px;
+ 
+}
+.buy{
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+   align-items: center;
+   gap: 8px;
+}
+.buy-icons{
+display: flex;
+flex-direction: row;
+gap: 8px;
+}
+.buy-icons-IoMdHeart{
+   background-color:#edf2f5 ;
+   height: 30px;
+   width:30px ;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   border-radius: 8px;
+}
+.buy-icons-BiSolidTrash{
+   background-color:#edf2f5 ;
+   height: 30px;
+   width:30px ;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   border-radius: 8px;
+}
+.storeCard{
+   display: flex;
+   justify-content: space-between;
+   width: 90%;
+}
+.card-price{
+   margin-right: 80px;
+   color: #f1117e;
+   font-size: 15px;
+   font-weight: bold;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap:6px ;
+
+}
+
+  

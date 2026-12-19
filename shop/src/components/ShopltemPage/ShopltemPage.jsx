@@ -17,14 +17,14 @@ import { FaRubleSign } from "react-icons/fa";
 import React from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { increment, decrement } from "../../features/counter/counter";
-import { setCardData} from "../../features/card/card";
+import { setCardData } from "../../features/card/card";
 
 const ShopItemPage = () => {
   const { id } = useParams(); // Получаем id из URL
 
   const dispatch = useDispatch();
   const storeCard = useSelector((state) => state.card.value);
- console.log(storeCard,'страница товара')
+  console.log(storeCard, "страница товара");
   const count = useSelector((state) => state.counter.value);
 
   const [showSellerInfo, setShowSellerInfo] = useState(false);
@@ -102,31 +102,30 @@ const ShopItemPage = () => {
             {/* <button onClick={()=>dispatch(increment())}>+</button> 
             <button onClick={()=>dispatch(decrement())}>-</button> */}
             <button
-              onClick={() =>{
-                console.log('кнопка нажата ')
-                 dispatch(
-                  setCardData([
-                    ...storeCard,
-                    {
-                      image: product.image,
-                       
-                      name: product.name,
-                      price: product.price,
-                      originalPrice: product.originalPrice,
-                      location: product.location,
-                      id:product.id,
-                      
+              onClick={() => {
+                console.log("кнопка нажата ");
+                const cardProduct = {
+                  image: product.image,
 
-                      category: product.category,
-                         },
-                  ]),
-                )
+                  name: product.name,
+                  price: product.price,
+                  originalPrice: product.originalPrice,
+                  location: product.location,
+                  id: product.id,
 
-              }
-
-
-                 
-              }
+                  category: product.category,
+                };
+                   localStorage.removeItem("card")
+                const storeCard = localStorage.getItem("card");
+                localStorage.setItem(
+                  "card",
+                  JSON.stringify(
+                    !storeCard ? [cardProduct] : [...storeCard, cardProduct],
+                  ),
+                );
+                
+                dispatch(setCardData([...storeCard, cardProduct]));
+              }}
               className="order-btn"
             >
               Добавить в корзину

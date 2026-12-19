@@ -7,7 +7,7 @@
   width: 100%;
 }
 body {
-  background: linear-gradient(to left,#003399,rgb(117, 204, 252));
+  /* background: linear-gradient(to left,#003399,rgb(117, 204, 252)); */
   font-family: sans-serif;
 }
 .footer-elements {
