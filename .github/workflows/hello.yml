@@ -8,7 +8,7 @@ jobs:
 
     steps:
       - name: Say hello
-        run: echo "Привет, разработчики!"
+        run: exit 1
 
       - name: Show Node version
         run: node --version
