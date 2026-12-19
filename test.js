@@ -8,4 +8,4 @@ if (result !== 5) {
   throw new Error("Ожидалось 5, а получили:  " + result);
 }
 
-console.log("Все тесты пройдены!!!")
+console.log("Все тесты пройдены!!")
