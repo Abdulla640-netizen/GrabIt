@@ -31,6 +31,7 @@ export const categories = [
   kidsProductsCategory,
   sportCategory,
 ];
+console.log('weffefwe')
 export const products = [
   {
    image:
