@@ -22,4 +22,4 @@ jobs:
           ls -la
           find . -maxdepth 3 -name "test.js"
       - name: Run simple test
-        run: node ..shop/test.js
+        run: node test.js
