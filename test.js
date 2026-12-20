@@ -4,8 +4,8 @@ function sum(a, b) {
 
 const result = sum(2, 3)
 
-if (result !== 6) {
-  throw new Error("Ожидалось 6, а получили:  " + result);
+if (result !== 5) {
+  throw new Error("Ожидалось 5, а получили:  " + result);
 }
 
 console.log("Все тесты пройдены!!")
