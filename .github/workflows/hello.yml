@@ -22,4 +22,12 @@ jobs:
           ls -la
           find . -maxdepth 3 -name "test.js"
       - name: Run simple test
-        run: node test.js
+        run: node test.js 
+
+      - name: Install shop dependencies
+        working-directory: shop
+        run: npm ci
+
+      - name: Run React tests
+        working-directory: shop
+        run: npm test
