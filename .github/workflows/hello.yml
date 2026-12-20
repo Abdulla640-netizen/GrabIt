@@ -14,7 +14,9 @@ jobs:
         run: node --version
 
       - name: Show files
-        run: pwd ls -la ls -la shop 2>/dev/null || true ls -la GrabIt/shop 2>/dev/null || true
-
+        run: |
+          pwd
+          ls -la
+          find . -maxdepth 3 -name "test.js"
       - name: Run simple test
         run: node ..shop/test.js
